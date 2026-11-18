@@ -1,0 +1,16 @@
+{
+  "name": "outer-heaven-ai",
+  "version": "1.0.0",
+  "description": "> **Status: v0.1-alpha (Offline Simulation Mode)**  \r > This project is currently in an experimental prototype stage. Environmental and smart-home sensor data are simulated locally via `data/environment_state.json`. Real hardware integration (Home Assistant / MQTT) and local voice biometrics are planned for future releases.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "devDependencies": {
+    "@semantic-release/git": "^11.0.1",
+    "@semantic-release/github": "^12.0.11",
+    "semantic-release": "^25.0.9"
+  }
+}
