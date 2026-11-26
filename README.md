@@ -15,7 +15,7 @@ Outer Heaven strictly separates resident administrators from guests:
 * **Admin Tier (Sudo / Read & Write):** Protected by password and a dynamic challenge-response authentication (`AuthMiddleware`) with automatic brute-force lockout. Grants full access to smart-home controls, status summaries, and system alerts.
 * **Guest Tier (Read-Only & Key-Phrase Auth):**
   * Unauthenticated guests are denied access to any household data or commands.
-  * Once authenticated via the required key-phrase (*"Doktor Cooper"*), guests receive read-only access to basic public information (e.g., weather, time).
+  * Once authenticated via the required key-phrase  guests receive read-only access to basic public information (e.g., weather, time).
   * Security-critical actions (e.g., unlocking doors, changing heating) remain strictly blocked for guests.
 
 ### Planned Voice-Biometrics & Wake-Word Pipeline (Roadmap)
