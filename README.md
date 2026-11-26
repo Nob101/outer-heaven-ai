@@ -1,9 +1,9 @@
-# Outer Heaven AI Core ("Sheldon")
+# Outer Heaven AI Core ("Steffi")
 
 > **Status: v0.1-alpha (Offline Simulation Mode)**  
 > This project is currently in an experimental prototype stage. Environmental and smart-home sensor data are simulated locally via `data/environment_state.json`. Real hardware integration (Home Assistant / MQTT) and local voice biometrics are planned for future releases.
 
-A local, privacy-focused Smart-Home AI assistant powered by **Ollama** (`hermes3`), **LangChain**, and **Gradio**. Inspired by classic sitcom sci-fi and theoretical physics enthusiasts, "Sheldon" manages simulated household states, enforces strict multi-tier access control, and acts as a pedantic yet helpful coding tutor for Java and JavaScript.
+A local, privacy-focused Smart-Home AI assistant powered by **Ollama** (`hermes3`), **LangChain**, and **Gradio**. Inspired by classic sitcom sci-fi and theoretical physics enthusiasts, "Steffi" manages simulated household states, enforces strict multi-tier access control, and acts as a pedantic yet helpful coding tutor for Java and JavaScript.
 
 ---
 
@@ -21,7 +21,7 @@ Outer Heaven strictly separates resident administrators from guests:
 ### Planned Voice-Biometrics & Wake-Word Pipeline (Roadmap)
 
 ```text
-[Voice Input: "Hey Sheldon..."]
+[Voice Input: "Hey Steffi..."]
                                  │
                    [1. Wake-Word Detection]
                                  │
@@ -37,11 +37,11 @@ Outer Heaven strictly separates resident administrators from guests:
 
 
 
-[1. Guest asks: "Hey Sheldon, wie wird das Wetter?"]
+[1. Guest asks: "Hey Steffi, wie wird das Wetter?"]
                          │
         [2. System detects: UNAUTHENTICATED GUEST]
                          │
-        [3. Sheldon responds:]
+        [3. Steffi responds:]
      "Für dich immer noch Doktor Cooper! Bitte identifiziere
       dich mit dem korrekten Titel, um Auskunft zu erhalten."
                          │
@@ -80,7 +80,7 @@ The Gradio web interface will open automatically at http://localhost:7860.
 Legal Disclaimer & Fan-Project Notice
 Non-Commercial Fan Project: This software is an independent, non-commercial hobby and educational project created purely for personal learning and entertainment.
 
-Trademarks & Parody: The persona and wake-word "Sheldon" / "Doktor Cooper" are affectionate parodies inspired by the character Sheldon Cooper from The Big Bang Theory (Warner Bros. Entertainment Inc. / CBS). The project name "Outer Heaven" is a nod to the Metal Gear franchise (Konami). This project is not affiliated with, endorsed by, or sponsored by any of the respective trademark or copyright holders.
+Trademarks & Parody: The persona and wake-word "Steffi" / "Doktor Cooper" are affectionate parodies inspired by the character Steffi Cooper from The Big Bang Theory (Warner Bros. Entertainment Inc. / CBS). The project name "Outer Heaven" is a nod to the Metal Gear franchise (Konami). This project is not affiliated with, endorsed by, or sponsored by any of the respective trademark or copyright holders.
 
 Liability Disclaimer: This software is provided "as is", without warranty of any kind. Do not connect this experimental prototype to critical physical security infrastructure (such as real door locks or alarm systems) without proper fail-safes. The author assumes no liability for any damages or malfunctions resulting from its use.
 
