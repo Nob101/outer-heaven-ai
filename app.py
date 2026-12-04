@@ -76,7 +76,7 @@ def chat_with_Steffi(
 
     try:
         # Parse structured JSON output from the model
-        response_json = json.loads(raw_response)
+        response_json = json.loads(raw_response, strict=False)
         spoken_text = response_json.get("spoken_response", "No response received.")
         code_snippet = response_json.get("code_snippet", "")
 

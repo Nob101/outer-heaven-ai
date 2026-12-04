@@ -2,7 +2,7 @@
 
 {
   "timestamp": "2026-09-19T22:15:00",
-  "location": "Graz, Austria",
+  "location": "Sydney, Australia",
   "environment": {
     "temperature_outdoor_celsius": 11.5,
     "weather_condition": "Heavy Rain",
@@ -19,7 +19,7 @@
   "presence": {
     "humans_home": true,
     "pets": [
-      {"type": "dog", "name": "Diamond Dog", "location": "garden"}
+      {"type": "dog", "name": "Dog", "location": "garden"}
     ]
   }
 }

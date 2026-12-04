@@ -105,7 +105,7 @@ def run_outer_heaven_agent(
         prompt = prompt.replace(placeholder, value)
 
     # Build connection to Ollama / Hermes 3
-    llm = OllamaLLM(model="hermes3", temperature=0.5, num_predict=2048)
+    llm = OllamaLLM(model="hermes3", temperature=0.5, num_predict=2048, format="json")
 
     print(f"Outer Heaven analyzing request ({normalized_role} | Focus: {focus.domain}) via Hermes 3 ...\n")
     response = llm.invoke(prompt)
