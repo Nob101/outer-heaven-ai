@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/e3852c57-b73b-4cf6-8876-5d2f82cb2708
+
 # Outer Heaven AI Core ("Steffi")
 
 > **Status: v0.1-alpha (Offline Simulation Mode)**  
